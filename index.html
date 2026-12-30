@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DocConvert Pro — Privacy Policy</title>
+  <title>DoConvert — Privacy Policy</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -24,10 +24,11 @@
 <body>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: May 2026</p>
+  <p class="updated">Last updated: December 2026</p>
 
   <p>
-    DocConvert Pro ("we", "our", or "the app") is committed to protecting
+    DoConvert (package com.savera.docconvert_pro, earlier called
+    DocConvert Pro; "we", "our", or "the app") is committed to protecting
     your privacy. This policy explains what data we collect, how we use it,
     and your rights.
   </p>
@@ -35,88 +36,161 @@
   <h2>1. Data We Collect</h2>
   <ul>
     <li>
-      <strong>Account information</strong> — If you sign in with Google,
-      we receive your name and email address from Google. This is used
-      only for authentication.
+      <strong>Account information</strong> — Signing in is optional. If you
+      sign in with Google, we receive your name and email address from
+      Google. This is used only for your account.
     </li>
     <li>
-      <strong>Guest mode</strong> — If you use Guest mode, no personal
-      information is collected.
+      <strong>Guest mode</strong> — If you use the app without signing in,
+      no name or email is collected.
     </li>
     <li>
-      <strong>Files</strong> — All file conversion happens locally on
-      your device. Your files are never uploaded to our servers.
+      <strong>Files</strong> — Converting, editing, scanning, reading text
+      and making templates all happen on your device. Your files are never
+      uploaded to our servers.
+    </li>
+    <li>
+      <strong>My Files</strong> — Files you keep in My Files are stored in
+      the app's own storage on your device. Uninstalling the app removes them.
+    </li>
+    <li>
+      <strong>Google Drive backup (optional, off by default)</strong> — If you
+      turn it on, the app copies your My Files to a "DoConvert Backup" folder
+      in <em>your own</em> Google Drive, using the Google account you choose.
+      The app uses Google's "drive.file" permission, so it can only see the
+      files it puts there, nothing else in your Drive. These files go from
+      your device to your Google Drive; they are not sent to us, and we
+      cannot see them.
     </li>
     <li>
       <strong>Conversion history</strong> — Stored locally on your device
-      only. Never transmitted to us.
+      only. Never sent to us.
     </li>
     <li>
-      <strong>Advertising</strong> — We use Google AdMob to show ads to
-      free users. AdMob may collect device identifiers and usage data.
+      <strong>Purchase information</strong> — If you subscribe to Pro, the
+      payment is handled entirely by Google Play; we never receive your
+      payment details. To confirm that a subscription is real, the app sends
+      the purchase code that Google Play gives it to our own check, which
+      runs on Google Cloud (Firebase) in Mumbai, India. The check asks Google
+      Play whether the subscription is active and answers the app. It does
+      not store the purchase code or any other data.
+    </li>
+    <li>
+      <strong>App integrity</strong> — When the app checks a subscription, it
+      uses Firebase App Check with Google Play Integrity, so that only the
+      genuine app from Google Play can use our check. Google checks the app
+      and device; we receive only a pass or fail, not personal information.
+    </li>
+    <li>
+      <strong>Crash reports</strong> — If the app crashes, Firebase
+      Crashlytics records technical details (what failed, phone model,
+      Android version, app version) to help us fix it. File contents are
+      never included.
+    </li>
+    <li>
+      <strong>Usage statistics</strong> — Firebase Analytics records a few
+      anonymous events, such as reaching the daily free limit and what was
+      chosen next, so we can set fair limits and prices. Firebase may collect
+      an app-instance ID and basic device information. File names and
+      contents are never logged.
+    </li>
+    <li>
+      <strong>Advertising</strong> — We use Google AdMob to show ads to free
+      users, including optional reward ads for extra conversions. AdMob may
+      collect device identifiers and usage data.
       See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
     </li>
     <li>
-      <strong>Purchase information</strong> — If you subscribe to Pro,
-      the transaction is handled entirely by Google Play. We receive only
-      a confirmation of the purchase, not your payment details.
+      <strong>Problem reports</strong> — If you choose "Report a problem",
+      your email app opens with your phone model, Android version, app
+      version, language and Pro status filled in. Nothing is sent unless you
+      send that email yourself.
     </li>
   </ul>
 
   <h2>2. How We Use Your Data</h2>
   <ul>
-    <li>To authenticate your account (Google Sign-In)</li>
+    <li>To sign you in, if you choose to sign in (Google Sign-In)</li>
     <li>To provide and improve the app's features</li>
-    <li>To show relevant ads to free-tier users (via AdMob)</li>
-    <li>To process and verify in-app purchases (via Google Play)</li>
+    <li>To back up your My Files to your own Google Drive, if you turn it on</li>
+    <li>To confirm Pro subscriptions with Google Play and prevent misuse</li>
+    <li>To find and fix crashes</li>
+    <li>To show ads to free-tier users (via AdMob)</li>
   </ul>
 
   <h2>3. Data Sharing</h2>
   <p>
     We do not sell, trade, or share your personal data with third parties,
-    except as described below:
+    except with the Google services the app is built on:
   </p>
   <ul>
     <li>
-      <strong>Google Firebase</strong> — used for authentication.
+      <strong>Google Firebase</strong> — sign-in, crash reports, usage
+      statistics, App Check and our subscription check (Cloud Functions).
       <a href="https://firebase.google.com/support/privacy">Firebase Privacy Policy</a>
     </li>
     <li>
-      <strong>Google AdMob</strong> — used for advertising on free tier.
+      <strong>Google Drive</strong> — only if you turn on backup, and only to
+      your own Drive.
       <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
     </li>
     <li>
-      <strong>Google Play Billing</strong> — used for subscriptions.
+      <strong>Google AdMob</strong> — advertising on the free tier.
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+    </li>
+    <li>
+      <strong>Google Play</strong> — subscriptions and app integrity.
       <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice">Google Play Privacy</a>
     </li>
   </ul>
 
   <h2>4. Data Retention</h2>
-  <p>
-    Your conversion history is stored only on your device and can be
-    cleared at any time from Settings → Clear History.
-    If you delete your account (Settings → Delete Account), all associated
-    data including your Firebase account is permanently deleted.
-  </p>
+  <ul>
+    <li>
+      Conversion history and My Files stay on your device. Clear history in
+      Settings → Clear History; uninstalling the app removes My Files.
+    </li>
+    <li>
+      Drive backup files stay in your Google Drive until you delete them.
+      Turning backup off stops new backups and leaves existing files in your
+      Drive; you can delete the "DoConvert Backup" folder from Google Drive
+      at any time.
+    </li>
+    <li>
+      Our subscription check keeps nothing.
+    </li>
+    <li>
+      Crash reports and usage statistics are kept by Google Firebase for a
+      limited time under its retention settings.
+    </li>
+    <li>
+      If you delete your account (Settings → Delete Account), your Firebase
+      account is permanently deleted and Drive backup is turned off on the
+      device.
+    </li>
+  </ul>
 
   <h2>5. Your Rights</h2>
   <ul>
-    <li>Access your data: your email is visible in Settings</li>
+    <li>See your data: your email is shown in Settings</li>
     <li>Delete your account: Settings → Account Actions → Delete Account</li>
     <li>Clear your history: Settings → Storage → Clear History</li>
+    <li>Turn off Drive backup: My Files or Settings → Google Drive backup</li>
     <li>Opt out of ads: upgrade to Pro</li>
+    <li>Any other request: email us (see Contact)</li>
   </ul>
 
   <h2>6. Children's Privacy</h2>
   <p>
-    DocConvert Pro is not directed at children under 13. We do not
-    knowingly collect data from children.
+    DoConvert is not directed at children under 13. We do not knowingly
+    collect data from children.
   </p>
 
   <h2>7. Security</h2>
   <p>
-    All data in transit is encrypted via HTTPS/TLS. All files are
-    processed on your device and never leave it.
+    All data in transit is encrypted with HTTPS/TLS. Files are processed on
+    your device. Drive backup talks directly to Google Drive over an
+    encrypted connection, with access limited to the files the app made.
   </p>
 
   <h2>8. Changes to This Policy</h2>
